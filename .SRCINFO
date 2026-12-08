@@ -1,0 +1,29 @@
+pkgbase = garnet-lang-bin
+	pkgdesc = Garnet lang — deterministic capability-checked language and evidence CLI (prebuilt binary)
+	pkgver = 0.8.5
+	pkgrel = 1
+	url = https://garnet-lang.org
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	license = Apache-2.0
+	depends = glibc>=2.34
+	provides = garnet-lang
+	conflicts = garnet-lang
+	options = !strip
+	options = !debug
+	source = SHA256SUMS-0.8.5::https://github.com/Island-Dev-Crew/garnet/releases/download/v0.8.5/SHA256SUMS
+	source = SHA256SUMS-0.8.5.asc::https://github.com/Island-Dev-Crew/garnet/releases/download/v0.8.5/SHA256SUMS.asc
+	source = LICENSE-MIT-0.8.5::https://raw.githubusercontent.com/Island-Dev-Crew/garnet/v0.8.5/LICENSE-MIT
+	source = LICENSE-APACHE-0.8.5::https://raw.githubusercontent.com/Island-Dev-Crew/garnet/v0.8.5/LICENSE-APACHE
+	validpgpkeys = 7431F1BFAC2A395DE8975A3C3DB8CC713A6BCD50
+	sha256sums = 386c4d3e81b4fbcfd6534339cd4421c0180a863b4cf512032d5b4713660fb6b3
+	sha256sums = 6c6e38266f549fe76563145784d5e3b300d2fb61e75040126b3d64ecdec49c06
+	sha256sums = 14b588d303e578e911cef9676cd08fc55f571f0c2ac4d3f43ca0801f990cce05
+	sha256sums = cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+	source_x86_64 = garnet-0.8.5-x86_64-unknown-linux-gnu.tar.gz::https://github.com/Island-Dev-Crew/garnet/releases/download/v0.8.5/garnet-0.8.5-x86_64-unknown-linux-gnu.tar.gz
+	sha256sums_x86_64 = 873a6c2de49282af9f4cd7ac266926ac95690857dcd3478a003a3e040d2cd20d
+	source_aarch64 = garnet-0.8.5-aarch64-unknown-linux-gnu.tar.gz::https://github.com/Island-Dev-Crew/garnet/releases/download/v0.8.5/garnet-0.8.5-aarch64-unknown-linux-gnu.tar.gz
+	sha256sums_aarch64 = 2614230a4be3bd95184680b726beb913e900ae2da408c37ee9879a8f4ba86680
+
+pkgname = garnet-lang-bin
